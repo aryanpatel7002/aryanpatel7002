@@ -1,17 +1,19 @@
-![Aryan Patel • AI and Data Science • Python, SQL and applied machine learning](./banner.svg)
+![Aryan Patel · AI and Data Science](./banner.svg?v=2)
 
-## Featured project · JobShield AI
+### 🔴 About me
 
-**An internship offer asks for a registration fee. What else should you check?**
+> I’m Aryan. I’m interested in what happens after a model makes a prediction. Can someone understand why a job offer was flagged and decide what to check next?
 
-JobShield AI helps students review job posts and offer letters before they apply. It accepts text, photos, PDFs and Word documents.
+### 🔴 Tools
 
-| Step | What happens |
-| --- | --- |
-| **Scan** | A linear SVM and language rules flag patterns such as upfront fees and requests for passwords. |
-| **Ask** | Ask Shield explains the flags in English or Hinglish. Try “Why this score?” |
-| **Review** | Check the flagged details with the employer independently. The scanner can’t verify an employer’s identity. |
+![Python, scikit-learn, Docker, Git and GitHub](https://skillicons.dev/icons?i=python,sklearn,docker,git,github&theme=dark)
+
+### 🔴 Featured build  /  JobShield AI
+
+**“Pay a registration fee to secure your internship.”** JobShield AI flags requests like this in job posts and offer letters. It combines a linear SVM with language rules, then explains the warning signs in English or Hinglish.
 
 **[Try a sample offer ↗](https://jobshieldd-ai.streamlit.app/)** &nbsp; · &nbsp; [Explore the code](https://github.com/aryanpatel7002/JobShield-AI) &nbsp; · &nbsp; [Validation notes](https://github.com/aryanpatel7002/JobShield-AI/blob/main/docs/V4.md)
 
-`Python` &nbsp; `Streamlit` &nbsp; `Text classification` &nbsp; `Docker`
+![JobShield AI held-out results on 3,172 historical job posts. Precision 80.92%, recall 72.60%, F1 76.53%.](./results.svg)
+
+The model caught **106 of 146** fraudulent postings in the historical test set. These results don’t measure performance on offer letters. Always verify an offer with the employer directly.
